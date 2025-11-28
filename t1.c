@@ -15,7 +15,7 @@ double calculateElectricFlux(double E, double A, double theta_degrees) {
 
 int main() {
     double E, A, theta;
-    printf("=== Electric Flux Calculator ===\n");
+    printf("Electric Flux Calculator\n");
     printf("Formula: Φ = E * A * cos(θ)\n");
     printf("Where:\n");
     printf("  E = Electric field magnitude\n");
@@ -53,4 +53,5 @@ int main() {
         printf("The electric flux is zero, indicating the field lines are parallel to the surface.\n");
     }
     return 0;
+
 }
